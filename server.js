@@ -8,7 +8,7 @@ app.use(express.json());
 
 // ⭐ YOUR OPENAI KEY HERE
 const client = new OpenAI({
-  apiKey: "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", // <-- paste your real key
+  apiKey: "", // <-- paste your real key
 });
 
 // ⭐ MAIN ROUTE
@@ -48,3 +48,4 @@ const PORT = 3000;
 app.listen(PORT, () => {
   console.log(`SORA backend running on http://localhost:${PORT}`);
 });
+
